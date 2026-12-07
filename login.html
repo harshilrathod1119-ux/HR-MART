@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login | HR Mart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><span class="logo">HR <span>Mart</span></span><details class="product-menu"><summary aria-label="Browse products"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg><span>Products</span></summary><ul><li><a href="product.html">Wireless Headphones</a></li><li><a href="smart-watch.html">Smart Watch</a></li><li><a href="running-shoes.html">Running Shoes</a></li><li><a href="travel-backpack.html">Travel Backpack</a></li><li><a href="action-camera.html">Action Camera</a></li><li><a href="sunglasses.html">Sunglasses</a></li><li><a href="bluetooth-speaker.html">Bluetooth Speaker</a></li><li><a href="cotton-tshirt.html">Cotton T-Shirt</a></li></ul></details></div></header>
+
+<section><div class="wrap login-wrap"><form id="login-form">
+<h2>Sign in to your account</h2>
+<label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required>
+<label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required>
+<button class="btn" type="submit">Login</button>
+</form></div></section>
+<script>
+document.getElementById('login-form').addEventListener('submit', function (event) {
+  event.preventDefault();
+  sessionStorage.setItem('hrMartLoggedIn', 'true');
+  window.location.replace('home.html');
+});
+</script>
+<script src='https://cdn.jotfor.ms/agent/embedjs/01a172535f88700089b591ac93c40256ee74/embed.js'>
+</script>
+</body>
+</html>
